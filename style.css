@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  background: linear-gradient(135deg, #ffffff, #ffffffbd);
+  width: 100%;
+  max-width: 470px;
+  padding: 40px 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.search {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.search input {
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  color: #555;
+  padding: 10px 25px;
+  height: 60px;
+  border-radius: 30px;
+  flex: 1;
+  margin-right: 16px;
+  font-size: 18px;
+}
+
+.search button {
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.search button:hover {
+  background: #d4fbf6;
+  transform: scale(1.05);
+}
+
+.search button img {
+  width: 20px;
+}
+
+.weather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.weather-icon {
+  width: 150px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.1));
+}
+
+.temp {
+  font-size: 80px;
+  font-weight: 500;
+  color: #222;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.city {
+  font-size: 45px;
+  font-weight: 400;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.condition {
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 30px;
+  text-transform: capitalize;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-top: 30px;
+  width: 100%;
+}
+
+.col {
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+
+.col img {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.humidity,
+.wind {
+  font-size: 28px;
+  font-weight: 500;
+  margin-top: -6px;
+}
+
+.col p {
+  font-size: 16px;
+  color: #222;
+  margin-top: 5px;
+}
+
+@media (max-width: 400px) {
+  .card {
+    padding: 30px 20px;
+  }
+
+  .temp {
+    font-size: 60px;
+  }
+
+  .city {
+    font-size: 35px;
+  }
+
+  .details {
+    padding: 0;
+  }
+
+  .col img {
+    width: 30px;
+  }
+
+  .humidity,
+  .wind {
+    font-size: 22px;
+  }
+}
