@@ -1,5 +1,5 @@
 const apiKey = "c51a469e24354341bf6135400262401";
-const apiUrl = "http://api.weatherapi.com/v1/current.json?key=";
+const apiUrl = "https://api.weatherapi.com/v1/current.json?key=";
 
 const searchBox = document.getElementById("city-name");
 const searchBtn = document.getElementById("search-btn");
@@ -20,7 +20,7 @@ async function checkWeather(city) {
             alert("Invalid city name");
             return;
         }
-
+            
         const data = await response.json();
 
         // Update DOM elements
